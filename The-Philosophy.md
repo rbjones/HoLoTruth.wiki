@@ -1,0 +1,12 @@
+Tha the ambition embraces General Autonomous Detective Intelligence demands a philosophical underpinning for an appropriate knowledge architecture capable of the desired level of diversity while maintaining consistency and rigour even while employing the most advanced methods from Artificial Intelligence and Deep Learning.
+
+Is this section a suitable minimalistic philosophical foundation is outlined.
+
+The natural basis for a minimalistic philosophy oriented towards formal science, engineering and technology is the positivistic tradition, particulalry in its most recent manifestation in the philosophy of Rudolf Carnap.
+The philosophy outlined here can therefore be considered a moderate 21st Century Neo-positivism.
+If you don't know what that means, don't worry, all will be explained.
+If you think you know what it means, bear in mind that positivism is traditionally *anti-philosophical*, its sweeps most philosophy into the waste-bin, and it is therefore generally condemned and misrepresentative to virtually all professional philosophers.
+So here are few notes mentioning doctrines [commonly associated with Rudolf Carnap](What-Carnap's-Philosophy-was-not) which were not in fact present or significant in his mature philosophy.
+
+
+
