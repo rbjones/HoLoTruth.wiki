@@ -6,7 +6,7 @@ These ideas are therefore presented in three principle domains:
 the formalisation and automation of deductive mathematics
 (encompassing and extending the principle aims of QED and Calculemus)
 - [General Deductive Intelligence](General-Deductive-Intelligence)
-- [Smart Contracts](Smart Contracts) <br />
+- [Deductive Smart Contracts](Smart Contracts) <br />
 autonomous declarative and deductive infrastructure for "smart contracts"
 
 
