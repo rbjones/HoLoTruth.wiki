@@ -2,11 +2,12 @@ The ambition starts with formal mathematics, the proposal amounting to an expans
 
 These ideas are therefore presented in three principle domains:
 
-- [The formalisation and automation of deductive mathematics](Formal Mathematics)<br />
+- [Formal Mathematics] (Formal Mathematics)<br />
+the formalisation and automation of deductive mathematics
 (encompassing and extending the principle aims of QED and Calculemus)
-- [General Deductive Intelligence](General-Deductive-Intelligence) 
-- [Smart Contracts](Smart Contracts)- <br />
-(autonomous declarative and deductive infrastructure for "smart contracts")
+- [General Deductive Intelligence](General-Deductive-Intelligence)
+- [Smart Contracts](Smart Contracts) <br />
+autonomous declarative and deductive infrastructure for "smart contracts"
 
 
 
