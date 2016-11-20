@@ -1,4 +1,4 @@
-[Manifesto](Manifesto)<br />
+[The DA-Hol Manifesto](The DA-Hol Manifesto)<br />
 * [The Ambition](The Ambition)
     - [Formal Mathematics](Formal Mathematics)
     - [General Deductive Intelligence](General Deductive Intelligence)
