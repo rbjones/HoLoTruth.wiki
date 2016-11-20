@@ -1,1 +1,1 @@
-The [DA-Hol](https:github.com.io/rbjones/DA-Hol) [wiki](https:github.com/rbjones/DA-Hol/wiki)
+The [DA-Hol](https://github.com.io/rbjones/DA-Hol) [wiki](https://github.com/rbjones/DA-Hol/wiki)
