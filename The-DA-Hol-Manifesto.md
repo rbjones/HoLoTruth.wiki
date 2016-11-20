@@ -1,5 +1,3 @@
-# *The DA-Hol Manifesto*
-
 Deductive reason is ubiquitous.
 No matter what the subject matter, deductive reasoning will be possible, and provides a reliable way of establishing new conclusions from established premises.
 
