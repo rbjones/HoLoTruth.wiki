@@ -1,4 +1,4 @@
-*The DA-Hol Wiki*
+**The DA-Hol Wiki**
 
 DA-Hol is intended to become a decentralised project developing a Decentralised Autonomous Higher Order Logic deduction-as-a-service application.
 This application depends upon an open architecture for globally distributed large scale mathematically precise and logically coherent knowledge representation (as abstract models).
