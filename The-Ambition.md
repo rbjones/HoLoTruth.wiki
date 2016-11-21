@@ -1,6 +1,6 @@
 The ambition starts with formal mathematics, the proposal amounting to an expansion of the aims of the QED manifesto, but broadens into a much broader conception of the applications of deduction and its automation.
 
-These ideas are therefore presented in three principle domains:
+These ideas are therefore presented in four principle domains:
 
 - [Formal Mathematics] (Formal Mathematics)  
 the formalisation and automation of deductive mathematics
