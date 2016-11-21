@@ -6,7 +6,7 @@ There is an organisational strategy and a technical strategy.
 
 - The project starts as a wiki in a github repo
 - Once sufficiently advanced, create room at Gitter, and post to hol-info to seek feedback and hope for collaborators
-- If collaborators appear, draft and debate informal constitution for project
+- If collaborators appear, draft and debate informal constitution for project  
 otherwise continue solo without constition
 - Formalise Constitution
 - Set up autonomous entity governed by the formal constitution
