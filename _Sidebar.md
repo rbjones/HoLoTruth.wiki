@@ -1,12 +1,12 @@
-[The DA-Hol Manifesto](The DA-Hol Manifesto)<br />
+[The DA-Hol Manifesto](The DA-Hol Manifesto)  
 * [The Ambition](The Ambition)
     - [Formal Mathematics](Formal Mathematics)
     - [General Deductive Intelligence](General Deductive Intelligence)
     - [Deductive Smart Contracts]()
-* [The Philosophy](The Philosophy)<br />
-* [The Architecture](The Architecture)<br />
+* [The Philosophy](The Philosophy)  
+* [The Architecture](The Architecture)  
     - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
     - [Autonomous Deductive Intelligence](Autonomous Deductive Intelligence)
     - [Assurance Levels](Assurance Levels)
-    - [Market Incubator](Market Incubator)
-* [Strategy and Plan](Strategy and Plan)<br />
+    - [Open-Market Incubator](Open-Market Incubator)
+* [Strategy and Plan](Strategy and Plan)  
