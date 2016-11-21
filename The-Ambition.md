@@ -10,5 +10,15 @@ diverse approaches, learning and evolving in a competitive autonomous marketplac
 - [Deductive Smart Contracts](Smart Contracts)  
 autonomous declarative and deductive infrastructure for "smart contracts"
 
+I don't envisage all of this happening under this one project.
+So I think in terms of a core and an ecosystem, and the sketch above is of the principal parts of the ecosystem as I think of it, though an ecosystem is the kind of think that is likely to grow lots of places you didn't think of.
+And then I would think that his particular project will focus down on something even smaller than the core, with other projects spinning off to address not quite should critical concerns.
+
+For further detail on how this breaks down see the Architecture.
+But as a first indication, the kind of thing that potentially goes on forever, such as QED or Calculemus-like capabilities, would be ecosystem and this project would just aim to provide a good place to do those things.
+Having reflected on what's needed and designed the core to deliver.
+
+
+
 
 
