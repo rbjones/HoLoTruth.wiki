@@ -5,4 +5,8 @@
     - [Deductive Smart Contracts]()
 * [The Philosophy](The Philosophy)<br />
 * [The Architecture](The Architecture)<br />
-* [The Strategy](The Strategy)<br />
+    - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
+    - [Autonomous Deductive Intelligence](Autonomous Deductive Intelligence)
+    - [Assurance Levels](Assurance Levels)
+    - [Market Incubator](Market Incubator)
+* [Strategy and Plan](Strategy and Plan)<br />
