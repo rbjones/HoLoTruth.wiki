@@ -9,12 +9,12 @@ If you think you know what it means, bear in mind that positivism is traditional
 It sweeps most philosophy into the waste-bin, and is therefore generally condemned and misrepresentative by virtually all professional philosophers.
 So here are few notes mentioning doctrines [commonly associated with Rudolf Carnap](What-Carnap's-Philosophy-was-not) which were not in fact present or significant in his mature philosophy and are not here adopted.
 
-- [!Some Philosophical Background](Some Philosophical Background)
-- [!The Problem and the Method](The Problem and the Method)
-- [!Abstract Entities and Models](Abstract Entities Models)
-- [!Logics, Logical Truth and Higher Order Logic](Logics, Logical Truth and Higher Order Logic)
-- [!Deduction and Induction](Deduction and Induction)
-- [!Consistency and Trust](Consistency and Trust)
-- [!Connecting Models to the World](Connecting Models to the World)
+- [Some Philosophical Background]
+- [The Problem and the Method](The Problem and the Method)
+- [Abstract Entities and Models](Abstract Entities Models)
+- [Logics, Logical Truth and Higher Order Logic](Logics, Logical Truth and Higher Order Logic)
+- [Deduction and Induction](Deduction and Induction)
+- [Consistency and Trust](Consistency and Trust)
+- [Connecting Models to the World](Connecting Models to the World)
 
 
