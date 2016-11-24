@@ -1,8 +1,11 @@
 - phenomenalism, i.e. the idea that only phenomena are real, i.e. that there are only sense data  
+
 Carnap never was a phenomenalist, not even while he was writing his _Aufbau_ (an attempt to establish a phenomenalistic account of the world).
 - nominalism, the desire to keep to an absolute minimum the kinds of things which are supposed to exist
+
 Nor was Carnap a nominalist, ontologically he was a free-wheeling pragmatist, quite happy to countenance the greatest extravagances of Cantorian set theory if these proved convenient for science.
 - the verification principle, i.e. the idea that the meaning of a sentence is it method of empirical verification, and that a sentence which lacks this kind of content is meaningless.  
+
 This certainly was one of Carnap's views, early in his career.
 However, he recognised soon enough that it was not tenable, and gradually watered it down to almost nothing.
 However, he continued to have an interest in the ways in which empirical science could be connected with the evidence supporting (or refuting) it, and this came later as work on confirmation theory and on the testing of empirical theories.
