@@ -2,14 +2,7 @@ That the ambition embraces General Autonomous Deductive Intelligence demands a p
 
 Is this section a suitable minimalistic philosophical foundation is outlined.
 
-The natural basis for a minimalistic philosophy oriented towards formal science, engineering and technology is the positivistic tradition, particulalry in its most recent manifestation in the philosophy of Rudolf Carnap.
-The philosophy outlined here can therefore be considered a moderate 21st Century Neo-positivism.
-If you don't know what that means, don't worry, all will be explained.
-If you think you know what it means, bear in mind that positivism is traditionally *anti-philosophical*.
-It sweeps most philosophy into the waste-bin, and is therefore generally condemned and misrepresentative by virtually all professional philosophers.
-So here are few notes mentioning doctrines [commonly associated with Rudolf Carnap](What-Carnap's-Philosophy-was-not) which were not in fact present or significant in his mature philosophy and are not here adopted.
-
-- [Some Philosophical Background]
+- [Some Philosophical Background](Some Philosophical Background)
 - [The Problem and the Method]
 - [Abstract Entities and Models]
 - [Logics, Logical Truth and Higher Order Logic]
