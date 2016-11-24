@@ -1,6 +1,6 @@
 - phenomenalism, i.e. the idea that only phenomena are real, i.e. that there are only sense data  
 
-Carnap never was a phenomenalist, not even while he was writing his _Aufbau_ (an attempt to establish a phenomenalistic account of the world).
+    Carnap never was a phenomenalist, not even while he was writing his _Aufbau_ (an attempt to establish a phenomenalistic account of the world).
 - nominalism, the desire to keep to an absolute minimum the kinds of things which are supposed to exist
 
 Nor was Carnap a nominalist, ontologically he was a free-wheeling pragmatist, quite happy to countenance the greatest extravagances of Cantorian set theory if these proved convenient for science.
