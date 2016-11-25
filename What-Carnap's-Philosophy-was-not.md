@@ -15,7 +15,7 @@ They do not judge him against what he was trying to achieve.
 What Carnap wanted to do was to facilitate the use in science of the kinds of formal notation to which he was first introduced by Gottlob Frege as a student, and which he was inspired to apply to make philosophy "scientific" and science formally rigorous.
 
 Admittedly, Carnap might not be considered as very successful in that.
-The widespread adoption of formal notations in science, as in mathematics, depends upon a level of technological support (in dealing with the extra complexity of detailed formal proofs) which has still 50 years after his death, still not been realised.
+The widespread adoption of formal notations in science, as in mathematics, depends upon a level of technological support (in dealing with the extra complexity of detailed formal proofs) which has, 50 years after his death, still not been realised.
 
 It is the purpose of this project to contribute to the realisation of the required technical infrastructure, and it depends on getting a minimal philosophical framework in place to render that enterprise intelligible.
 
