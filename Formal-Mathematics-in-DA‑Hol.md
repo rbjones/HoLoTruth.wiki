@@ -1,3 +1,14 @@
+The principle features here are:
+
+* Full support for formal derivation and application of "classical" mathematics, either in the _abstract_ simple type theory (STT) or in Higher Order Set theory (HOST), via STT with a strong axiom of infinity (or an axiomatic Higher Order Set Theory).
+Congenial concrete presentations of mathematical syntax do not belong to the abstract core.
+
+* To achieve computational efficiency HOL will be both the object language and the meta-language, and the logical kernel will evaluate computable expressions in either the meta- or the object-language as part of the proof/computation process.
+
+* If more exotic type systems, classical or constructive, are desired, it is recommended that embeddings are used, 
+though, since there is no native concrete syntax, such embedded concrete languages are at a par with HOL itself.
+
+ 
 I think of DA-Hol as a 21st Century sequel to the QED project, though the proposal is much broader in scope. I do therefore regard it as a core requirement that good support for mathematics is provided.
 
 However, my own sense of priorities in this may be quite different to that of some, or perhaps even many other QED protagonists, so I will clarify this here, and spell out the consequences these differences have for the core technologies proposed.
