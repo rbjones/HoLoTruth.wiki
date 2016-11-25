@@ -3,7 +3,7 @@ The principle features here are:
 * Full support for formal derivation and application of "classical" mathematics, either in the _abstract_ simple type theory (STT) or in Higher Order Set theory (HOST), via STT with a strong axiom of infinity (or an axiomatic Higher Order Set Theory).
 Congenial concrete presentations of mathematical syntax do not belong to the abstract core.
 
-* To achieve computational efficiency HOL will be both the object language and the meta-language, and the logical kernel will evaluate computable expressions in either the meta- or the object-language as part of the proof/computation process.
+* To achieve computational efficiency HOL will be both the object language and the meta-language, and the logical kernels (there may be more than one) may evaluate computable expressions in either the meta- or the object-language as part of the proof/computation process.
 
 * If more exotic type systems, classical or constructive, are desired, it is recommended that embeddings are used, 
 though, since there is no native concrete syntax, such embedded concrete languages are at a par with HOL itself.
