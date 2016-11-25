@@ -8,3 +8,4 @@ The wiki at this stage consists only of a ["Manifesto"](The DA‑Hol Manifesto),
 Throughout the wiki you will find stubs in the form of text in square brackets eventually to be linked to another page.
 
 
+[full content listing](full content listing)
