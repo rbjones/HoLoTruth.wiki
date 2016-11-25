@@ -13,10 +13,10 @@
 * [Strategy and Plan](Strategy and Plan)  
 
 [The DA-Hol Manifesto](The DA‑Hol Manifesto)  
-*[The Ambition](The Ambition)  
-*[The Philosophy](The Philosophy)  
+* [The Ambition](The Ambition)  
+* [The Philosophy](The Philosophy)  
     - [Some Philosophical Background](Some Philosophical Background)  
         o [What Carnap's Philosophy was not](What Carnap's Philosophy was not)  
-*[The Architecture](The Architecture)  
-*[The Plan](Strategy and Plan)  
+* [The Architecture](The Architecture)  
+* [The Plan](Strategy and Plan)  
   
