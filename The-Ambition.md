@@ -5,7 +5,7 @@ These ideas are therefore presented in four principle domains:
 - [Formal Mathematics] (Formal Mathematics in DA‑Hol)  
 the formalisation and automation of deductive mathematics
 (encompassing and extending the principle aims of QED and Calculemus)
-- [Deductive Web]
+- [Deductive Web](Deductive Web)
 not just mathematics, but science, engineering and technology can be formalised as mathematical models in Higher Order Logic, and our knowledge of the world can be rendered in mathematics and made more amenable to rigorous deduction than it would otherwise be, a "semantic web" in HOL
 - [General Deductive Intelligence]
 diverse approaches, learning and evolving in a competitive autonomous marketplace
