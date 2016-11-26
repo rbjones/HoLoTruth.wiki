@@ -17,5 +17,5 @@ Though keen to support mathematics, I am more interested in the applications of 
 
 It is very hard to anticipate what kinds of foundation system, if any, may ultimately find favour among this kind of professional mathematician. Most of them aren't really interested, some of them think they don't need a foundation at all, much less a formal one, and when foundational ideas become relatively fashionable among mathematicians, they are likely (as, I suggest, in the case of HOTT), to be even less acceptable to the majority of mathematicians as a working environment than the traditional ones which they have been happy to mostly ignore.
 
-We have no time to debate foundations, there is an opportunity in the state of Machine Learning today which to achieve a step function in the proficiency of machine mathematics and we should sieze the initiative today with what we have.
-This sentiment is I think underpinned by the enduring popularity of Mike Gordan's HOL (for such I shall call it!), after three decades of debate about whether the type system is flexible enough.
+We have no time to debate foundations, there is an opportunity in the state of Machine Learning today to achieve a step function in the proficiency of machine mathematics and we should seize the initiative today with what we have.
+This sentiment is I think underpinned by the enduring popularity of Mike Gordan's HOL, despite three decades of debate about the merits of the simple type system.
