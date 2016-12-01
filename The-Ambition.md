@@ -26,17 +26,8 @@ This champion Go player is an application of deep neural nets.
 But these deep neural nets are essentially providing heuristics to guide and evaluate a forward search which is itself programmed rather than learned.
 Thus we obtain an intelligence which comes closer to reasoning about the problems it addresses than typical applications of deep learning, and an approach which seems readily applicable to deductive applications.
 
-
-
-
-
-
-
-
-
-The ambition starts with formal mathematics, the proposal amounting to an expansion of the aims of the QED manifesto, but broadens into a much broader conception of the applications of deduction and its automation.
-
-These ideas are therefore presented in four principle domains:
+Further elaboration of the ambition which inspires this project is presented in four parts, which are related to the structure of knowledge and the machinery for its exploitation, considering firstly the logico-mathematical machinery with which we construct scientific models of the world around and the detailed engineering models to support technology development and industrial and commercial applications.
+The mechanisms for incubation of deductive intelligence are mooted, and the ways in which this deductive intelligence, together with data from sensors and other oracular sources feed inference processes enabling deductive `smart contracts' and other varieties of deductive business process automation.
 
 - [Formal Mathematics] (Formal Mathematics in DA‑Hol)  
 the formalisation and automation of deductive mathematics
