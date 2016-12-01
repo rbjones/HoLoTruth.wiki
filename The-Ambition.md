@@ -1,3 +1,35 @@
+The ambition here is very broad.
+
+To engage with it you must first of all contemplate the possibility of a major paradigm shift in information processing, from _computation_ to _inference_, taking place on a global scale.
+In the context of that _possibility_, the aim of this project is to position _Higher Order Logic_ (HOL), and more specifically that particular formulation of HOL which has its roots in Russell and Church and was formulated by Mike Gordon, as a universal foundation enabling this paradigm shift.
+
+Computer support for formal deduction has now been under development for more than half a century, and the use of these methods continues to be, in most application domains, highly labour intensive.
+Its extensive use with currently available technologies is improbable.
+Its use, even by that group of academics who have been most concerned with logical proofs, those conducting research in pure mathematics, has been very limited indeed.
+The paradigm shift I anticipate is therefore predicated on substantial advances in the form of machine intelligence, and the architecture proposed aims (inter alia) to provide an incubator for that kind of machine intelligence.
+
+I am not myself an expert in machine intelligence, and in believing that this is the moment for a project which anticipates and provides a home for deductive machine intelligence I am not claiming that I have any special recipe for its attainment (though several aspects of the proposal are designed with that in mind).
+It is the present state, rate of advancement and scale of commitment to machine intelligence (independently of anything which might take place under this project) that gives me belief that advancement in this special but general domain, not yet conspicuous, may be soon upon us.
+
+Of the various factors contributing to this present state, it is advances in specialised hardware which may be the most important:
+- by bringing machines up to a level of performance in deep learning which yields effective commercial and industrial applications
+- in promising rapid further reductions in the cost of training as specialised hardware performance achieves a better-than-Moore's-law trajectory
+
+Commercial applications of deep learning are now so pervasive that no organisation can afford to ignore them for fear of disruption by those who will.
+Nevertheless, those working on the automation of proof are likely to look at the achievements of deep learning and be skeptical about whether they come anywhere near delivering the kind of intelligence we see in mathematicians.
+We see many examples of the kind of intuitive capability, such as sound and image recognition, which were not thought of as requiring intelligence at all until AI research showed how hard they were to achieve, and there present realisation may be thought due rather to the scale of raw compute now available than the (undoubted) sophistication of the algorithms available.
+
+There are however some examples which fall outside this pattern and which may provide a model for some not-so-distant achievement in deductive intelligence.
+The best known of these is the achievement of the AlphaGo system.
+
+
+
+
+
+
+
+
+
 The ambition starts with formal mathematics, the proposal amounting to an expansion of the aims of the QED manifesto, but broadens into a much broader conception of the applications of deduction and its automation.
 
 These ideas are therefore presented in four principle domains:
