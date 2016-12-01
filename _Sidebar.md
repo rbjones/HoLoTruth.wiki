@@ -6,6 +6,7 @@
     - [Deductive Smart Contracts](Deductive Smart Contracts)
 * [The Philosophy](The Philosophy)  
     - [Some Philosophical Background](Some Philosophical Background)
+    - [The Problem and the Method](The Problem and the Method)
 * [The Architecture](The Architecture)  
     - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
     - [Autonomous Deductive Intelligence](Autonomous Deductive Intelligence)
