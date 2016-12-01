@@ -9,18 +9,22 @@ Its use, even by that group of academics who have been most concerned with logic
 The paradigm shift I anticipate is therefore predicated on substantial advances in the form of machine intelligence, and the architecture proposed aims (inter alia) to provide an incubator for that kind of machine intelligence.
 
 I am not myself an expert in machine intelligence, and in believing that this is the moment for a project which anticipates and provides a home for deductive machine intelligence I am not claiming that I have any special recipe for its attainment (though several aspects of the proposal are designed with that in mind).
-It is the present state, rate of advancement and scale of commitment to machine intelligence (independently of anything which might take place under this project) that gives me belief that advancement in this special but general domain, not yet conspicuous, may be soon upon us.
+It is the present state, rate of advancement and scale of commitment to machine intelligence (independently of anything which might take place under this project) that gives me belief that progress of machine intelligence in this special yet general domain, not yet conspicuous, may be soon upon us.
 
 Of the various factors contributing to this present state, it is advances in specialised hardware which may be the most important:
 - by bringing machines up to a level of performance in deep learning which yields effective commercial and industrial applications
 - in promising rapid further reductions in the cost of training as specialised hardware performance achieves a better-than-Moore's-law trajectory
 
-Commercial applications of deep learning are now so pervasive that no organisation can afford to ignore them for fear of disruption by those who will.
-Nevertheless, those working on the automation of proof are likely to look at the achievements of deep learning and be skeptical about whether they come anywhere near delivering the kind of intelligence we see in mathematicians.
-We see many examples of the kind of intuitive capability, such as sound and image recognition, which were not thought of as requiring intelligence at all until AI research showed how hard they were to achieve, and there present realisation may be thought due rather to the scale of raw compute now available than the (undoubted) sophistication of the algorithms available.
+Commercial applications of deep learning are now so pervasive that no organisation can afford to ignore them for fear of disruption by those who will, and this commercial imperative is fuelling the advances in hardware which will continue to expand the domains of effective application.
+
+Nevertheless, those working on the automation of proof are likely to look at the achievements of deep learning and be skeptical about whether they come anywhere near delivering in machines the kind of intelligence which we see in mathematicians, and which are prerequisite for the mooted paradigm shift.
+We see many examples of the kind of intuitive pattern-matching capabilities, such as sound and image recognition, which were not thought of as requiring intelligence at all until AI research showed how hard they were to achieve, and their present realisation may be thought due rather to the scale of raw compute now available than the (undoubted) sophistication of the algorithms available.
 
 There are however some examples which fall outside this pattern and which may provide a model for some not-so-distant achievement in deductive intelligence.
-The best known of these is the achievement of the AlphaGo system.
+The best known of these is that of the AlphaGo system.
+This champion Go player is an application of deep neural nets.
+But these deep neural nets are essentially providing heuristics to guide and evaluate a forward search which is itself programmed rather than learned.
+Thus we obtain an intelligence which comes closer to reasoning about the problems it addresses than typical applications of deep learning, and an approach which seems readily applicable to deductive applications.
 
 
 
