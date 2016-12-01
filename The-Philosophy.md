@@ -3,7 +3,7 @@ That the ambition embraces General Autonomous Deductive Intelligence demands a p
 Is this section a suitable minimalistic philosophical foundation is outlined.
 
 - [Some Philosophical Background](Some Philosophical Background)
-- [The Problem and the Method]
+- [The Problem and the Method](The Problem and the Method)
 - [Abstract Entities and Models]
 - [Logics, Logical Truth and Higher Order Logic]
 - [Deduction and Induction]
