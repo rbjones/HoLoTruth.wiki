@@ -3,7 +3,7 @@
     - [Formal Mathematics](Formal Mathematics in DA‑Hol)
     - [Deductive Web](Deductive Web)
     - [General Deductive Intelligence](General Deductive Intelligence)
-    - [Deductive Smart Contracts]()
+    - [Deductive Smart Contracts](Deductive Smart Contracts)
 * [The Philosophy](The Philosophy)  
 * [The Architecture](The Architecture)  
     - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
