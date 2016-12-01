@@ -5,6 +5,7 @@
     - [General Deductive Intelligence](General Deductive Intelligence)
     - [Deductive Smart Contracts](Deductive Smart Contracts)
 * [The Philosophy](The Philosophy)  
+    - [Some Philosophical Background](Some Philosophical Background)
 * [The Architecture](The Architecture)  
     - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
     - [Autonomous Deductive Intelligence](Autonomous Deductive Intelligence)
