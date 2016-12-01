@@ -14,7 +14,7 @@ This kind of reasoning is intended ultimately to automate or partially automate 
 
 The desire is to provide an architecture which can be used to advance this kind of formal modelling in default of machine intelligence in much the same way as it is conducted at present using interactive theorem provers with a patchwork of proof automation capabilities, but whicn provides a context in which more powerful machine intelligence can contribute as it evolves, and which is conducive to that evolution.
 
-Certian features of the intended architecture can be touched upon here (and expanded later in the architectural exposition) as intended to facilitiate and exploit deductive intelligence.
+Certain features of the intended architecture can be touched upon here (and expanded later in the architectural exposition) as intended to facilitate and exploit deductive intelligence.
 
 
 
@@ -22,6 +22,3 @@ Certian features of the intended architecture can be touched upon here (and expa
 
 
 
-
-
-The project is intended to provi
