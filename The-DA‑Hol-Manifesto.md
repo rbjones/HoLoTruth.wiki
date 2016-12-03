@@ -8,3 +8,5 @@ Given a precise specification of requirement, and good models of the available m
 - [The Philosophy](The Philosophy)
 - [The Architecture](The-Architecture)
 - [The Plan](The Plan)
+
+a note on [hype cycles](hype cycles)
