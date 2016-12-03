@@ -12,10 +12,22 @@ I also doubt that mathematicians will make much use of proof technology until ma
 
 I have watched from a distance several great hype-cycles in AI, when expectations have been raised by some new achievement which in the end has proved more limited than it first seemed.
 
-Do I think "Deep Learning" yet another, or have the problem now been cracked?
+Do I think "Deep Learning" yet another hype-cycle, or has the problem now been cracked?
 
+Well I don't have any doubt that Deep Learning is delivering commercially valuable capabilities, that a worthwhile number of the present avalanche of applications will pay off.
+Are we anywhere near achieving the kind of machine intelligence which would be needed for a significant impact on the automation of deductive reasoning?
+I don't see it yet.
+But I do see a model in the AlphaGo project, for a way of using deep learning which might well pay off in interactive or automatic theorem proving, a combination of deep learning and forward search.
+Presumably, a pure neural net solution could accomplish this kind of effect, for we humans do it that way, but that's not how the Deep Mind team did it, and its probably not the way theorem proving will be cracked.
+
+So you may see here, that with some reservations I am optimistic about the prospects for applications of deep learning in theorem proving.
+However, the project I propose here does not entirely depend on success in machine intelligence.
+I do think that the range and scale of application which I think in terms of does depend on it, but that the architecture I outline will be valuable before such advances are secured, and it is intended to provide an environment conducive for the evolution of intelligent deductive automation.
 
 # BlockChain and Smart Contracts
+
+My enthusiasm for blockchain technologies is much more heavily qualified, and these qualifications need to be spelled out.
+
 
 
 
