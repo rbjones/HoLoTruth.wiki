@@ -16,6 +16,8 @@ The desire is to provide an architecture which can be used to advance this kind 
 
 Certain features of the intended architecture can be touched upon here (and expanded later in the architectural exposition) as intended to facilitate and exploit deductive intelligence.
 
+[...]
+
 
 
 
