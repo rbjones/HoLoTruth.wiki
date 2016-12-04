@@ -28,7 +28,7 @@ I do think that the range and scale of application which I think in terms of doe
 
 My enthusiasm for blockchain technologies is much more heavily qualified, and these qualifications need to be spelled out.
 
-
+[...]
 
 
 
