@@ -1,7 +1,7 @@
 The ambition here is very broad.
 
 To engage with it you must first of all contemplate the possibility of a major paradigm shift in information processing, from _computation_ to _inference_, taking place on a global scale.
-In the context of that _possibility_, the aim of this project is to position _Higher Order Logic_ (HOL), and more specifically that particular formulation of HOL which has its roots in Russell and Church and was formulated by Mike Gordon, as a universal foundation enabling this paradigm shift.
+In the context of that _possibility_, the aim of this project is to position _Higher Order Logic_ (HOL), and more specifically that particular formulation of HOL which has its roots in Russell and Church and was formulated by Mike Gordon, as a universal foundation enabling this paradigm shift. What it means to call HOL a "universal foundation", and the grounds for supposing it so, are not our present concern, but will be addressed later as _philosophical_ issues.
 
 Computer support for formal deduction has now been under development for more than half a century, and the use of these methods continues to be, in most application domains, highly labour intensive.
 Its extensive use with currently available technologies is improbable.
