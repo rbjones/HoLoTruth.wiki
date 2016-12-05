@@ -9,4 +9,5 @@
         * [What Carnap's Philosophy was not](What Carnap's Philosophy was not)  
 * [The Architecture](The Architecture)  
 * [The Plan](Strategy and Plan)  
-  
+
+[hype cycles](hype cycles)
