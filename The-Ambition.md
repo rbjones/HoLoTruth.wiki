@@ -41,14 +41,12 @@ Deductive proof delivers trustworthy results, and the proposed architecture deli
 This may be of value in business processes even where the complexity of reasoning falls well below that required in mathematical research.
 We now see an impetus for the automation of business processes through so-called "smart contracts" and believe that declarative languages presenting models in abstract HOL may be advantageous in these applications.
 
-I don't envisage all of this happening under this one project.
-So I think in terms of a core and an ecosystem, and the sketch above is of the principal parts of the ecosystem as I think of it, though an ecosystem is the kind of think that is likely to grow lots of places you didn't think of.
-And then I would think that his particular project will focus down on something even smaller than the core, with other projects spinning off to address not quite should critical concerns.
+Its not envisages that all of this would happening under this one project.
+Think in terms of a core and an ecosystem, and the sketch above is of the principal parts of the whole.
+Anything sufficiently substantial and self contained will become a subproject, or a related project.
+DA-Hol will begin as rhetoric, graduate through architectural exposition and high level design, detailed design of key standards and then prototype and further develop key components.
 
-For further detail on how this breaks down see the Architecture.
-But as a first indication, the kind of thing that potentially goes on forever, such as QED or Calculemus-like capabilities, would be ecosystem and this project would just aim to provide a good place to do those things.
-Having reflected on what's needed and designed the core to deliver.
-
+For further detail on how this breaks down see the architectural sketch in this manifesto.
 
 
 
