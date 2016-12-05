@@ -4,6 +4,11 @@ No matter what the subject matter, deductive reasoning will be possible, and pro
 Many very important forms of non-deductive reasoning can be reduced to deductive reasoning in the context of models capturing accepted empirical knowledge.
 Given a precise specification of requirement, and good models of the available means, the design of artefacts meeting those requirements by the given means can in principle be accomplished by purely deductive inference.
 
+There have been grand projects for the application of computers to formal deductive reasoning in the past.
+Half a century ago, it became for a while the dominant paradigm for achieving machine intelligence, and more recently and modestly, the "QED Manifesto" sought to establish a large scale enterprise to deliver on the promise of machines in the development and exploitation of formal proof in mathematics.
+
+The project sets out once more to articulate that greater early conception of the scope of mechanised deductive reason, to supply a rationale and philosophy to underpin it, an architecture, strategy and plan for its realisation.
+
 - [The Ambition](The Ambition)
 - [The Philosophy](The Philosophy)
 - [The Architecture](The-Architecture)
