@@ -15,16 +15,18 @@ Of the various factors contributing to this present state, it is advances in spe
 - by bringing machines up to a level of performance in "deep learning" which yields effective commercial and industrial applications
 - in promising rapid further reductions in the cost of training, as specialised hardware performance achieves a better-than-Moore's-law improvement trajectory
 
-Commercial applications of deep learning are now so pervasive that no organisation can afford to ignore them for fear of disruption by those who do not, and this commercial imperative is fuelling the advances in hardware which will continue to expand the domains of effective application.
+Commercial applications of deep learning are now so pervasive that no organisation can afford to ignore them for fear of disruption by compettitors who do not.
+This commercial imperative is fuelling the advances in hardware which will continue to multiply the domains of effective application.
 
-Nevertheless, those working on the automation of proof are likely to look at the achievements of deep learning and be skeptical about whether they come anywhere near delivering in machines the kind of intelligence which we see in mathematicians, and which are prerequisite for the mooted paradigm shift.
-We see many examples of the kind of intuitive pattern-matching capabilities, such as sound and image recognition, which were not thought of as requiring intelligence at all until AI research showed how hard they were to mechanise, and their present realisation may be thought due rather to the scale of raw compute now available than the (undoubted) sophistication of the algorithms available.
+Nevertheless, those working on the automation of proof are likely to look at the achievements of deep learning and be skeptical about whether they come anywhere near delivering in machines the kind of intelligence which we see in mathematicians, and which may be thought prerequisite for the mooted paradigm shift.
+We see many examples of the kind of intuitive pattern-matching capabilities, such as sound and image recognition, which were not thought of as requiring intelligence at all until AI research showed how hard they were to mechanise.
+Their present realisation may be thought due rather to the scale of raw compute now available than to the (undoubted) sophistication of the algorithms now available.
 
-There are however some examples which fall outside this pattern and which may provide a model for some not-so-distant achievement in deductive intelligence.
-The best known of these is that of the AlphaGo system.
+There are however, examples which fall outside this pattern and which may provide a model for some not-so-distant achievement in deductive intelligence.
+Well known among these is the AlphaGo system.
 This champion Go player is an application of deep neural nets.
-But these deep neural nets are essentially providing heuristics to guide and evaluate a forward search which is itself programmed rather than implemented by learning in a neural net.
-Thus we obtain an intelligence which comes closer to reasoning about the problems it addresses than typical applications of deep learning, and an approach which seems potentially adaptable to deductive applications.
+But these deep neural nets provide heuristics which guide trajectory and evaluate positions in a forward search which is itself programmed rather than realised by learning in a neural net.
+Thus we obtain an intelligence which comes closer to reasoning about the problems it addresses than many applications of deep learning, and an approach which seems potentially adaptable to deductive applications.
 
 Further elaboration of the ambition which inspires this project is presented in four parts, which are related to the structure of knowledge and the machinery for its exploitation, considering firstly the logico-mathematical machinery with which we construct scientific models of the world around and the detailed engineering models to support technology development and industrial and commercial applications.
 Mechanisms for incubation of deductive intelligence are mooted, and the ways in which this deductive intelligence, together with data from sensors and other oracular sources feed inference processes enabling deductive `smart contracts' and other varieties of deductive business process automation.
