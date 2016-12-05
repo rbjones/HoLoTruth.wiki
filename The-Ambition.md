@@ -46,7 +46,7 @@ Think in terms of a core and an ecosystem, and the sketch above is of the princi
 Anything sufficiently substantial and self contained will become a subproject, or a related project.
 DA-Hol will begin as rhetoric, graduate through architectural exposition and high level design, detailed design of key standards and then prototype and further develop key components.
 
-For further detail on how this breaks down see the architectural sketch in this manifesto.
+For further detail on how this breaks down, follow the links to the four sub-topics and then see the architectural sketch in this manifesto.
 
 
 
