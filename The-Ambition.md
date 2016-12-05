@@ -29,7 +29,7 @@ Thus we obtain an intelligence which comes closer to reasoning about the problem
 Further elaboration of the ambition which inspires this project is presented in four parts, which are related to the structure of knowledge and the machinery for its exploitation, considering firstly the logico-mathematical machinery with which we construct scientific models of the world around and the detailed engineering models to support technology development and industrial and commercial applications.
 Mechanisms for incubation of deductive intelligence are mooted, and the ways in which this deductive intelligence, together with data from sensors and other oracular sources feed inference processes enabling deductive `smart contracts' and other varieties of deductive business process automation.
 
-- [Formal Mathematics] (Formal Mathematics in DA‑Hol)  
+- [Formal Mathematics] (Formal Mathematics)  
 The formalisation and automation of deductive mathematics
 (encompassing and extending the principle aims of QED and Calculemus)
 - [Deductive Cloud](Deductive Cloud)
