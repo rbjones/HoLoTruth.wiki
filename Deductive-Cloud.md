@@ -1,10 +1,10 @@
-The idea presented here as the _Deductive Web_ is analogous to the W3C "Semantic Web" but strictly formal and deductive.
+The idea presented here as the _Deductive Cloud_ is analogous to the W3C "Semantic Web" but strictly formal and deductive.
 
 As I understand it, the motivation of the "Semantic Web" is to enable web search which is sensitive to meanings, not confined to seeking syntactic features of web documents.
 The Semantic Web initiative sought to realise this by defining special markup languages which could be used to annotate web documents giving information about their content.
 This is nn enabler for _intelligent_ search, an application of machine intelligence, and one imagines it as working primarily in the realm of _common sense_, in the way in which a human being might search the web, but rather more rapidly.
 
-DA-Hol counterposes and aims to provide infrastructure for intelligent deductive inference (which encompasses search) in a strictly formal context, and it is this strictly formal counterpart to the semantic web which is called the "Deductive Web".
+DA-Hol counterposes and aims to provide infrastructure for intelligent deductive inference (which encompasses search) in a strictly formal context, and it is this strictly formal counterpart to the semantic web which is called here the "Deductive Cloud".
 
 There are two main faces to this.
 
