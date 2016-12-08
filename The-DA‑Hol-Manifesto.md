@@ -7,7 +7,7 @@ Given a precise specification of requirement, and good models of the available m
 There have been grand projects for the application of computers to formal deductive reasoning in the past.
 Half a century ago, it became for a while the dominant paradigm for achieving machine intelligence, and more recently and modestly, the "QED Manifesto" sought to establish a large scale enterprise to deliver on the promise of machines in the development and exploitation of formal proof in mathematics.
 
-The project sets out once more to articulate that greater early conception of the scope of mechanised deductive reason, to supply a rationale and philosophy to underpin it, an architecture, strategy and plan for its realisation.
+This project sets out once more to articulate that greater early conception of the scope of mechanised deductive reason, to supply a rationale and philosophy to underpin it, an architecture, strategy and plan for its realisation.
 
 - [The Ambition](The Ambition)
 - [The Philosophy](The Philosophy)
