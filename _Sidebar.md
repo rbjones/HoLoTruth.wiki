@@ -7,6 +7,7 @@
 * [The Philosophy](The Philosophy)  
     - [Some Philosophical Background](Some Philosophical Background)
     - [The Problem and the Method](The Problem and the Method)
+    - [Metaphysics and Ontology](Metaphysics and Ontology)
 * [The Architecture](The Architecture)  
     - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
     - [Autonomous Deductive Intelligence](Autonomous Deductive Intelligence)
