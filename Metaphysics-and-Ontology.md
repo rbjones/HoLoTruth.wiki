@@ -23,6 +23,22 @@ The resolution of these problems is not required for our enterprise.
 For our purposes, it suffices to give to the term "purely abstract entity" that meaning which renders it convenient for our purposes.
 
 In doing this it is convenient to take a leaf out of the book of the later Wittgenstein, by construing language as a game and taking the liberty of arranging the rules to suit our project.
+In the following talk of (purely-)abstract entities the rules of the game, of the language associated with this kind of entity, are as follows.
+A kind of abstract entity is defined by giving properties common to all entities of this kind, and giving existence criteria determining which of the possible entities with those properties exist.
+A simple but important example is that of pure extensional sets.
+The features common to all such entities are, firstly that they may have members which are themselves pure extensional sets, they may be members of other pure extensional sets, and they are extensionally unique; no other pure extensional set has exactly the same members.
+We then stipulate which of these sets exist, for simplicity let us say that, there exists an empty set and that for any finite collection of pure extensional sets there is a pure extensional set whose extension is that collection.
+
+The question whether such sets "really exist" has no meaning in this fragment of language.
+The meaning of the phrase "there exists a pure extensional set x such that P x" is determined exclusively by the rules of the game just given.
+
+Bertrand Russell talked of such entities as "logical fictions".
+This is a position which we could here also adopt without any pragmatic consequences.
+I don't care for it myself, because to call something a fiction is to deny its existence, and since we are in the business of devising new languages for technical purposes, we get to chose what 
+
+
+
+
 
 
 
