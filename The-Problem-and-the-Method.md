@@ -25,7 +25,7 @@ Of course, it is know that meta-circular definitions may have more than one fixe
 This small and unambiguous portion of natural language is the eye of our needle.
 Through this eye we will pull a language at first very simple, but powerful, abstract HOL.
 This language will by incremental conservative extension grow to provide for the formalisation of mathematics, science, engineering, and any other kind of propositional knowledge.
-Though underlying abstract language in all these domains is formal, and therefore precise enough to support long chains of rigorous deduction, concrete presentations can be in whatever form best suits its intended audience, even through the ubiquitous chat-bot.
+Though the underlying abstract language in all these domains is formal, and therefore precise enough to support long chains of rigorous deduction, concrete presentations can be in whatever form best suits its intended audience, even through the ubiquitous chat-bot.
 
 
 
