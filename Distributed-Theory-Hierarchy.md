@@ -20,7 +20,7 @@ Often this will be a _definition_, but sometimes some constraint which does not 
 
 More detail on the structure of [logical contexts](Logical Contexts)
 
-### Theories
+### Abstract Theories
 
 When new results are deduced, these are saved in the deductive cloud as _theories_.
 A theory consists of three main parts.
