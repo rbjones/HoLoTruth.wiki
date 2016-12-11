@@ -2,10 +2,15 @@ In DA-Hol we use [_abstract HOL_ as a "universal" representation for knowledge](
 
 Here we sketch some of the key aspects of how that works.
 
-- [Logical Contexts](#logical-contexts)
-- [Abstract Theories](#abstract-theories)
-- [Concrete Theories](#concrete-theories)
+The deductive cloud comes in two principal ways:
 
+* [Native](#native)
+    - [Logical Contexts](#logical-contexts)
+    - [Abstract Theories](#abstract-theories)
+    - [Concrete Theories](#concrete-theories)
+* Interpreted(#interpreted)
+
+## Native
 ### Logical Contexts
 
 All knowledge representation is to be done in languages obtained by extension of the core abstract HOL language.
