@@ -8,7 +8,7 @@ The deductive cloud comes in two principal ways:
     - [Logical Contexts](#logical-contexts)
     - [Abstract Theories](#abstract-theories)
     - [Concrete Theories](#concrete-theories)
-* Interpreted(#interpreted)
+* [Interpreted](#interpreted)
 
 ## Native
 ### Logical Contexts
