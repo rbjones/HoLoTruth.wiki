@@ -1,4 +1,4 @@
-In DA-Hol we use _abstract HOL_ as a "universal" representation for knowledge.
+In DA-Hol we use [_abstract HOL_ as a "universal" representation for knowledge](HOL for Knowledge Representation).
 
 
 
