@@ -21,7 +21,7 @@ The problem to be solved by this analogy is what I call "the problem of regress 
 This is the problem that in order to define the meaning of some language we must use language, but for the definition to make sense, we need to define the language in which it was given, and then the language in which _that_ definition was given.
 We therefore require either an infinite regression of language definitions, or some "meta-circularity" (the definition directly or indirectly given in the language itself).
 
-Of course, it is know that meta-circular definitions may have more than one fixed point, and therefore do not by themselves suffice to fix a language but the combination of a meta-circular definition with a careful description in a small and relatively unambiguous portion of natural language will suffice for our purposes.
+Of course, it is known that meta-circular definitions may have more than one fixed point, and therefore do not by themselves suffice to fix a language but the combination of a meta-circular definition with a careful description in a small and relatively unambiguous portion of natural language will suffice for our purposes.
 This small and unambiguous portion of natural language is the eye of our needle.
 Through this eye we will pull a language at first very simple, but powerful, abstract HOL.
 This language will by incremental conservative extension grow to provide for the formalisation of mathematics, science, engineering, and any other kind of propositional knowledge.
