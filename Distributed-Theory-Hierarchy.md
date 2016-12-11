@@ -11,7 +11,7 @@ The deductive cloud comes in two principal ways:
 * [Interpreted](#interpreted)
 
 ## Native
-### Logical Contexts
+### [Logical Contexts](Logical Contexts)
 
 All knowledge representation is to be done in languages obtained by extension of the core abstract HOL language.
 In these abstract languages.
@@ -22,8 +22,6 @@ Resources are new files with an associated URI (often a URL) which extend by ref
 Because the internal language is abstract, the contexts are spartan.
 The abstract language is extended by adding new vocabulary, and the new vocabulary is given meaning by some _constraint_ which is a sentence in HOL which will be true only if the values of the new names is as required.
 Often this will be a _definition_, but sometimes some constraint which does not wholly determine the value of the new names may be used.
-
-More detail on the structure of [logical contexts](Logical Contexts)
 
 ### Abstract Theories
 
