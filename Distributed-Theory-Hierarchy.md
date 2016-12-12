@@ -9,6 +9,8 @@ The deductive cloud comes in two principal ways:
     - [Abstract Theories](#abstract-theories)
     - [Concrete Theories](#concrete-theories)
 * [Non-native](#non-native)
+    - Static
+    - Dynamic
 
 ## Native
 ### [Logical Contexts](Logical Contexts)
