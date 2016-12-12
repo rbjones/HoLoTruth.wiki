@@ -49,7 +49,6 @@ However, a variety of methods can be deployed which will permit reasoning in con
 The problem is particularly difficult for data sources which are dynamic, for if treated naively these will be prolific sources of contradictions, so we sketch here some possible approaches to each of these broad categories in turn.
 
 - Static external data  
-
 There are two distinct classes of method which can be used to reason about static data in the cloud.
 These both depend on a formal semantics for the data in question.
 In the first case this is given in the meta-language, and results in the alien data source being defined as an alternative concrete syntax for HOL.
