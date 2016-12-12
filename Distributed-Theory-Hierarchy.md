@@ -9,8 +9,8 @@ The deductive cloud comes in two principal ways:
     - [Abstract Theories](#abstract-theories)
     - [Concrete Theories](#concrete-theories)
 * [Non-native](#non-native)
-    - Static
-    - Dynamic
+    - [Static](#static)
+    - [Dynamic](#dynamic)
 
 ## Native
 ### [Logical Contexts](Logical Contexts)
@@ -50,7 +50,7 @@ However, a variety of methods can be deployed which will permit reasoning in con
 
 The problem is particularly difficult for data sources which are dynamic, for if treated naively these will be prolific sources of contradictions, so we sketch here some possible approaches to each of these broad categories in turn.
 
-### Static external data  
+### Static  
 
 There are two distinct classes of method which can be used to reason about static data in the cloud.
 These both depend on a formal semantics for the data in question.
@@ -66,7 +66,7 @@ This the classic patter for a "shallow" semantic embedding.
 
 Once that is done, the data can be imported to create a matching HOL context.
 
-### Dynamic external data  
+### Dynamic
 
 The problems arising from non-monotonicity of changes in the premise set for deductive inference has been widely discussed in the AI community, and is often thought to require the use of "non-monotonic logic".
 DA-Hol itself is founded in a monotonic logic, but the universality of this logical system means that any coherent logical system with a definite semantics will be interpretable in abstract HOL and may therefore be used as a concrete presentation for an idiolect of HOL.
