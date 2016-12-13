@@ -28,14 +28,17 @@ This champion Go player is an application of deep neural nets.
 But these deep neural nets provide heuristics which guide the trajectory and evaluate positions in a forward search which is itself programmed rather than realised by learning in a neural net.
 Thus we obtain an intelligence which comes closer to reasoning about the problems it addresses than many applications of deep learning, and an approach which seems potentially adaptable to deductive applications.
 
-Further elaboration of the ambition which inspires this project is presented in four parts, which are related to the structure of knowledge and the machinery for its exploitation, considering firstly the logico-mathematical machinery with which we construct scientific models of the world around and the detailed engineering models to support technology development and industrial and commercial applications.
+Further elaboration of the ambition which inspires this project is presented in four parts, which are related to the structure of knowledge and the machinery for its exploitation, considering firstly the logico-mathematical machinery with which we construct scientific models of the world about us and the detailed engineering models which support technology development and industrial and commercial applications.
 Mechanisms for incubation of deductive intelligence are mooted, and the ways in which this deductive intelligence, together with data from sensors and other oracular sources feed inference processes enabling deductive `smart contracts' and other varieties of deductive business process automation.
+
+- [How Deduction Trumps Computation](How Deduction Trumps Computation)
 
 - [Formal Mathematics] (Formal Mathematics)  
 The formalisation and automation of deductive mathematics
 (encompassing and extending the principle aims of QED and Calculemus)
 - [Deductive Cloud](Deductive Cloud)
-Not just mathematics, but science, engineering and technology can be formalised as mathematical models in Higher Order Logic, and our knowledge of the world can be rendered in mathematics and made more amenable to rigorous deduction than it would otherwise be, a "semantic web" in abstract HOL (with diverse concrete presentations)
+Not just mathematics, but science, engineering and technology can be formalised as mathematical models in Higher Order Logic.
+Our knowledge of the world can be rendered in mathematics and made more amenable to rigorous deduction than it would otherwise be, a "semantic web" in abstract HOL (with diverse concrete presentations)
 - [General Deductive Intelligence](General Deductive Intelligence)
 Our architecture is intended to provide a suitable context for collaboration between man and machine, each learning from the other, learning and evolving in a competitive autonomous marketplace
 - [Deductive Smart Contracts]  
