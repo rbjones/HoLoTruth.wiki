@@ -1,7 +1,8 @@
 The principle elements of the architecture proposed are as follows:
 
-- [Distributed Theory Hierarchy](Distributed Theory Hierarchy) as Knowledge Base  
+- [Distributed Knowledge Hierarchy](Distributed Theory Hierarchy) as Knowledge Base  
 Rather than keeping a theory hierarchy private to each instance of a theorem prover, the DA-Hol architecture provides for a single distributed theory hierarchy and a diversity of proof tools, which undertake or contribute to extensions to that hierarchy.
-- [Autonomous Deductive Intelligence](autonomous deductive intelligence) providing Deduction-as-a-Service
-- Theorems tagged with [Assurance Levels] and signed by deducing agent
+- [Distributed Theory Development](Distributed Theory Development)
+- [Assurance Levels] In an elaboration of the scheme whereby "oracles" are admitted subject to tagging of results with information about which oracles they depend upon, proof tools have unique identifiers (URIs)  which are combined to give "assurance levels" which tag theorems in a theory, and associated RSA key pairs used to tag and sign theorems
+- [Deductive Intelligence](deductive intelligence) providing Deduction-as-a-Service
 - Agents (and people) train and evolve in an [Proof-Market Incubator]
