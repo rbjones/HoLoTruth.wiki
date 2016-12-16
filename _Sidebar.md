@@ -1,5 +1,6 @@
 [The DA-Hol Manifesto](The DA‑Hol Manifesto)  
 * [The Ambition](The Ambition)
+    - [The Deductive Paradigm Shift](The Deductive Paradigm Shift)
     - [Formal Mathematics](Formal Mathematics)
     - [Deductive Cloud](Deductive Cloud)
     - [General Deductive Intelligence](General Deductive Intelligence)
