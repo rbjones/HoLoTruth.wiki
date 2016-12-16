@@ -33,7 +33,7 @@ Mechanisms for incubation of deductive intelligence are mooted, and the ways in 
 
 - [How Deduction Trumps Computation](How Deduction Trumps Computation)
 
-- [The Deductive Paradigm Shift](The Deductive Paradigm Shift}  
+- [The Deductive Paradigm Shift](The Deductive Paradigm Shift)  
 To understand the proposal you must first engaged with the idea of a major paradigm shift in the way that computers process information.
 - [Formal Mathematics] (Formal Mathematics)  
 The formalisation and automation of deductive mathematics
