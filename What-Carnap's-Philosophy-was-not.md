@@ -10,7 +10,7 @@
     However, he recognised soon enough that it was not tenable, and gradually watered it down to almost nothing.
     He did continue to have an interest in the ways in which empirical science could be connected with the evidence supporting (or refuting) it, and this came later as work on confirmation theory and on the testing of empirical theories.
 
-When conventional refutations are given of "logical positivism", by which is principally meant the philosopy of Rudolf Carnap, the authors rarely pay much attention to whati Carnap clearly documents as his principal aims.
+When conventional refutations are given of "logical positivism", by which is principally meant the philosopy of Rudolf Carnap, the authors rarely pay much attention to what Carnap clearly documents as his principal aims.
 They do not judge him against what he was trying to achieve.
 What Carnap wanted to do was to facilitate the use in science of the kinds of formal notation to which he was first introduced by Gottlob Frege as a student, and which he was inspired to apply to make philosophy "scientific" and science formally rigorous.
 
