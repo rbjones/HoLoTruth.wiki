@@ -1,4 +1,4 @@
-The principle elements of the architecture proposed are as follows:
+The principal elements of the architecture proposed are as follows:
 
 - [Distributed Knowledge Hierarchy](Distributed Theory Hierarchy) as Knowledge Base  
 Rather than keeping a theory hierarchy private to each instance of a theorem prover, the DA-Hol architecture provides for a single distributed theory hierarchy and a diversity of proof tools, which undertake or contribute to extensions to that hierarchy.
