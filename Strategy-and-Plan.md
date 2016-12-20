@@ -1,6 +1,6 @@
 Strategy is as yet embryonic.
 
-There is an [organisational strategy](#The Organisational Strategy) and a [technical strategy](The Technical Strategy).
+There is an [organisational strategy](#The Organisational Strategy) and a [technical strategy](#the technical strategy).
 
 ## The Organisational Strategy
 
