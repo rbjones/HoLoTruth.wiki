@@ -5,7 +5,7 @@ The ambition here is very broad.
 To understand the proposal you must first engaged with the idea of a major paradigm shift in the way that computers process information.
 - [Formal Mathematics] (Formal Mathematics)  
 The formalisation and automation of deductive mathematics
-(encompassing and extending the principle aims of QED and Calculemus)
+(encompassing and extending the principal aims of QED and Calculemus)
 - [Deductive Cloud](Deductive Cloud)
 Not just mathematics, but science, engineering and technology can be formalised as mathematical models in Higher Order Logic.
 Our knowledge of the world can be rendered in mathematics and made more amenable to rigorous deduction than it would otherwise be, a "semantic web" in abstract HOL (with diverse concrete presentations)
