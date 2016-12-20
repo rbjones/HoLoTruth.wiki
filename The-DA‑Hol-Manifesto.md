@@ -3,6 +3,6 @@ The aim of this project is to build software to support an _Intelligent Deductiv
 - [The Ambition](The Ambition)
 - [The Philosophy](The Philosophy)
 - [The Architecture](The-Architecture)
-- [The Plan](The Plan)
+- [Strategy and Plan](Strategy and Plan)
 
 a note on [hype cycles](hype cycles)
