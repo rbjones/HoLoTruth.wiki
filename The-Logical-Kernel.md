@@ -1,8 +1,8 @@
 The logical kernel is designed to achieve the following effects:
 
-    - abstraction from concrete representations (this results from structuring of the context/theory representation and use of abstract rather than concrete syntax except on end-user interfaces)  
-    - Computational efficiency to support _caclulemus_ like functionality, i.e. efficient execution of calculable functions  
-    - full logical metalanguage allows intelligent assistants to understand high level proofs  
+- abstraction from concrete representations (this results from structuring of the context/theory representation and use of abstract rather than concrete syntax except on end-user interfaces)  
+- Computational efficiency to support _caclulemus_ like functionality, i.e. efficient execution of calculable functions  
+- full logical metalanguage allows intelligent assistants to understand high level proofs  
 
 Here are some features we envisage in such a logical kernel.
 
