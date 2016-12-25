@@ -10,6 +10,7 @@
     - [The Problem and the Method](The Problem and the Method)
     - [Metaphysics and Ontology](Metaphysics and Ontology)
 * [The Architecture](The Architecture)  
+    - [The Logical Kernel](The Logical Kernel)
     - [Distributed Theory Hierarchy](Distributed Theory Hierarchy)
     - [Autonomous Deductive Intelligence](Autonomous Deductive Intelligence)
     - [Assurance Levels](Assurance Levels)
