@@ -1,4 +1,9 @@
-Here are some features we envisage in a logical kernel.
+The logical kernel is designed to achieve the following effects:
+    - abstraction from concrete representations (this results from structuring of the context/theory representation and use of abstract rather than concrete syntax except on end-user interfaces)
+    - Computational efficiency to support _caclulemus_ like functionality, i.e. efficient execution of calculable functions
+    - full logical metalanguage allows intelligent assistants to understand high level proofs
+
+Here are some features we envisage in such a logical kernel.
 
 -  the kernel will be follow an augmented LCF paradigm, i.e.:  
     * the logical kernel provides inference functions which implement a fixed set of derived rules in the HOL logic.
