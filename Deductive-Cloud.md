@@ -14,3 +14,5 @@ It should be noted here that the proposal is that empirical theories are introdu
 The theories are not asserted, they are just defined.
 When applied, a definition is given using these defined scientific terms of some hypothetical (or actual, it makes no difference) physical situation, and theorems are derived which establish, for example, whether that system satisfies some specification of how it is intended to behave.
 All this is purely mathematical, no claim about the physical world is made, but results are obtained which can be interpreted as conditional observations about the physical world.
+
+2. ..,

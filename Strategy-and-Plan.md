@@ -1,8 +1,10 @@
+## Strategy and Plan
+
 Strategy is as yet embryonic.
 
 There is an [organisational strategy](#The Organisational Strategy) and a [technical strategy](#the technical strategy).
 
-## The Organisational Strategy
+### The Organisational Strategy
 
 The organisation needs and opportunities depend on how many other creative developers decide to contribute to the project.
 So long as its just me, organisation is almost a non-problem, but even then since the architecture is intended to support (and even depend upon) autonomous deductive agents, there are "organisational" problems about how that should be done (even if only one human, still, any number of machines).
@@ -15,7 +17,7 @@ However, since this is designed to be a contribution to a digital economy, the e
 
 The crypto-digital-economy is a moving target, so ideas about how this project fits into it are fluid, but the organisational strategy is to evolve the organisation to intercept what seems, as the architecture is filled out and prototyped, to be the most effective way of delivering the benefits promised by the architecture.
 
-## The Technical Strategy
+### The Technical Strategy
 
 The technical strategy is essentially _architecture_ then _intelligence_ then _application_.
 But of course, it is essential that the earlier stages are exposed to feedback from prototyping and implementing the later stages.
