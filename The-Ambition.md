@@ -1,4 +1,6 @@
-The ambition here is very broad.
+## The Ambition
+
+The ambition here is broad.
 
 
 - [The Deductive Paradigm Shift](The Deductive Paradigm Shift)  
