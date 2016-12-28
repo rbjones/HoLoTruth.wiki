@@ -8,9 +8,9 @@ DA-Hol counterposes and aims to provide infrastructure for intelligent deductive
 
 There are two main faces to this.
 
-1. The formalisation of science, engineering, and other domains of knowledge, by manual encoding of the relevant theories as formal models.  
+- The formalisation of science, engineering, and other domains of knowledge, by manual encoding of the relevant theories as formal models.  
 It should be noted here that the proposal is that empirical theories are introduced in much the same manner as mathematical ones, by conservative extension, aka definition.
 The theories are not asserted, they are just defined.
 When applied, a definition is given using these defined scientific terms of some hypothetical (or actual, it makes no difference) physical situation, and theorems are derived which establish, for example, whether that system satisfies some specification of how it is intended to behave.
 All this is purely mathematical, no claim about the physical world is made, but results are obtained which can be interpreted as conditional observations about the physical world.
-2. ..,
+- ??
