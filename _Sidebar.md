@@ -1,4 +1,4 @@
-[Propositional Language, Truth and Deductive Logic](propositional language, truth and deductive logic)  
+[Propositional Language, Truth, and Deductive Logic](propositional language, truth, and deductive logic)  
 * [The Ambition](The Ambition)
     - [The Deductive Paradigm Shift](The Deductive Paradigm Shift)
     - [Formal Mathematics](Formal Mathematics)
