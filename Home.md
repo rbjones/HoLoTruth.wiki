@@ -1,4 +1,4 @@
-# **The DA-Hol Wiki**
+# The DA-Hol Wiki
 
 This DA-Hol project aims to exploit Higher Order Logic (HOL) as an abstract _lingua franca_ of a global "deductive cloud", in which, on a large scale, computation with data is displaced by, or placed in che context of, inference on formal propositions.
 
