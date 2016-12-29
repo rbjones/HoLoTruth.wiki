@@ -1,5 +1,5 @@
 
-## The Problem and The Method
+### The Problem and The Method
 
 [Preliminary Discussion](Preliminary Discussion)
 
