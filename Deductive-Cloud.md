@@ -1,5 +1,5 @@
 
-## Deductive Cloud
+##z# Deductive Cloud
 
 The idea presented here as the _Deductive Cloud_ is analogous to the W3C "Semantic Web" but strictly formal and deductive.
 
