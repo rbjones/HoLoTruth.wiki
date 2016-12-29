@@ -1,4 +1,5 @@
-# Distributed Theory Hierarchy
+
+## Distributed Theory Hierarchy
 
 In DA-Hol we use [_abstract HOL_ as a "universal" representation for knowledge](HOL for Knowledge Representation).
 
@@ -14,8 +15,8 @@ The deductive cloud comes in two principal ways:
     - [Static](#static)
     - [Dynamic](#dynamic)
 
-## Native
-### [Logical Contexts](Logical Contexts)
+### Native
+#### [Logical Contexts](Logical Contexts)
 
 All knowledge representation is to be done in languages obtained by extension of the core abstract HOL language.
 These abstract languages are defined by structures which are called "logical contexts", whose role is to define a HOL signature, and to constrain (define) the names in that signature. 
@@ -28,7 +29,7 @@ The abstract language is extended by adding new vocabulary, and the new vocabula
 Often this will be a _definition_, but sometimes the constraint will not wholly determine the values of the new names.
 These constraints are usually _conservative_.
 
-### Abstract Theories
+#### Abstract Theories
 
 When new results are deduced, these are saved in the deductive cloud as _theories_.
 A theory consists of three main parts.
@@ -38,12 +39,12 @@ The two logical contexts required are a context for the object language in which
 As in LCF systems generally the language in which proofs are expressed is extensible, and as theories are developed the vocabulary used to describe proofs is often extended as well.
 In this case this language is an abstract HOL language, but as with all other uses of abstract HOL, the concrete presentation may be chosen to suit the users of the system.
 
-### Concrete Theories
+#### Concrete Theories
 
 A concrete theory is a theory together with information describing how that theory may be presented to agents which require something more concrete than the abstract structures, typically people, and which facilitates the entry of extensions (of contexts or theories).
 Once again, HOL is used to define the concrete presentations, and a context is needed which provides the necessary vocabulary for defining the concrete presentation, this is a kind of meta-context and may itself come as a concrete theory.
 
-## Non-native
+### Non-native
 
 DA-Hol is not intended only to support deduction in small logical enclaves of the cloud.
 It is intended to provide a framework for reasoning deductively about anything which can be found in "the cloud".
@@ -52,7 +53,7 @@ However, a variety of methods can be deployed which will permit reasoning in con
 
 The problem is particularly difficult for data sources which are dynamic, for if treated naively these will be prolific sources of contradictions, so we sketch here some possible approaches to each of these broad categories in turn.
 
-### Static  
+#### Static  
 
 There are two distinct classes of method which can be used to reason about static data in the cloud.
 These both depend on a formal semantics for the data in question.
@@ -68,7 +69,7 @@ This the classic patter for a "shallow" semantic embedding.
 
 Once that is done, the data can be imported to create a matching HOL context.
 
-### Dynamic
+#### Dynamic
 
 The problems arising from non-monotonicity of changes in the premise set for deductive inference has been widely discussed in the AI community, and is often thought to require the use of "non-monotonic logic".
 DA-Hol itself is founded in a monotonic logic, but the universality of this logical system means that any coherent logical system with a definite semantics will be interpretable in abstract HOL and may therefore be used as a concrete presentation for an idiolect of HOL.
