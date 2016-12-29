@@ -1,3 +1,4 @@
+
 ## Strategy and Plan
 
 Strategy is as yet embryonic.

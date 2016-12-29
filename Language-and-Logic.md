@@ -1,4 +1,5 @@
-## Language and Logic
+
+### Language and Logic
 
 We are concerned here exclusively with _propositional_ language and _deductive_ logic.
 

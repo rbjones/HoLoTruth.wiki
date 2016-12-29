@@ -1,4 +1,5 @@
-## Hype Cycles##
+
+### Hype Cycles
 
 I like to think, even speculate, about "the big picture" and DA-Hol is one big part of an even bigger story I am painting.
 In this I connect DA-Hol with some ideas which may be thought now near a peak of un-realistic expectation.

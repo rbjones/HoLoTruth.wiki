@@ -1,3 +1,4 @@
+
 ## The Architecture
 
 The principal elements of the architecture proposed are as follows:
