@@ -8,3 +8,4 @@ The aim of this project is to build software to support an _Intelligent Deductiv
 - [Strategy and Plan](Strategy and Plan)
 
 a note on [hype cycles](hype cycles)
+
