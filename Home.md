@@ -4,6 +4,6 @@ This DA-Hol project aims to exploit Higher Order Logic (HOL) as an abstract _lin
 
 It is envisaged that the present paradigm for interactive theorem proving on locally complete logical structures be evolved into support for reasoning in and contributing to globally distributed contexts, and that proof itself become a distributed collaboration between intelligent meat and machine in a marketplace which provides an incubator for deductive intelligence.
 
-**[Propositional Language, Truth and Deductive Logic](propositional language, truth and deductive logic)**
+**[Propositional Language, Truth, and Deductive Logic](propositional language, truth, and deductive logic)**
 
 [full content listing](full content listing)
