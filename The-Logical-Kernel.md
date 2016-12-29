@@ -1,5 +1,5 @@
 
-## The Logical Kernel
+### The Logical Kernel
 
 The logical kernel is designed to achieve the following effects:
 
