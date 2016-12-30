@@ -1,5 +1,5 @@
 
-### What Carnap's Philosophy Was Not
+#### What Carnap's Philosophy Was Not
 
 - phenomenalism, i.e. the idea that only phenomena are real, that there are only sense data  
 

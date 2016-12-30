@@ -1,5 +1,5 @@
 
-## The Logical Kernel
+### The Logical Kernel
 
 The logical kernel is designed to achieve the following effects:
 
@@ -18,3 +18,4 @@ Here are some features we envisage in such a logical kernel.
     * the metalanguage is also HOL and is used in high level descriptions of proofs
     * theorem proving takes place in two logical contexts at once, an object context and a meta-context.
 The meta context contains the definitions of all the high-level proof capabilities used in a proof, and the high level proof can therefore be preserved to admit re-validation of proofs after their initial construction.
+

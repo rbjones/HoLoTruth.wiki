@@ -1,5 +1,5 @@
 
-### Preliminary Discussion
+#### Preliminary Discussion
 
 The deductive cloud is a repository for knowledge about logic, mathematics, and about the physical world we inhabit, in suitable form for rigorous deductive reasoning by intelligent artefacts.
 
