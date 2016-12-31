@@ -5,7 +5,7 @@ DA-Hol is the centrepiece of the transition from computation to inference propos
 
 It is envisaged that the present paradigm for interactive theorem proving on locally complete logical structures be evolved into support for reasoning in and contributing to globally distributed contexts, and that proof itself become a distributed collaboration between intelligent meat and machine in a marketplace which provides an incubator for deductive intelligence.
 
-**[Propositional Language, Truth, and Deductive Logic](propositional language, truth, and deductive logic)**
+**[Language Truth and Logic](language truth logic)**
 
 [toc](_toc)
 
