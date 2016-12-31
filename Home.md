@@ -7,5 +7,5 @@ It is envisaged that the present paradigm for interactive theorem proving on loc
 
 **[Propositional Language, Truth, and Deductive Logic](propositional language, truth, and deductive logic)**
 
-[toc](full content listing)
+[toc](_toc)
 
