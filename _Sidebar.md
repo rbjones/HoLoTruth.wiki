@@ -12,7 +12,7 @@
 * [The Architecture](The-Architecture)  
     - [The Logical Kernel](The-Logical-Kernel)
     - [Distributed Theory Hierarchy](Distributed-Theory-Hierarchy)
-    - [Autonomous Deductive Intelligence](Autonomous-Deductive-Intelligence)
-    - [Assurance Levels](Assurance-Levels)
-    - [Open-Market Incubator](Open-Market-Incubator)
+    - [Autonomous Deductive Intelligence]
+    - [Assurance Levels]
+    - [Open-Market Incubator]
 * [Strategy and Plan](Strategy-and-Plan)  
