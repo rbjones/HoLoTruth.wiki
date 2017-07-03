@@ -3,7 +3,7 @@
 
 We are concerned here exclusively with _propositional_ language and _deductive_ logic.
 
-[Propositional Language](#propositional language)  
+[Propositional Language](#propositional-language)  
 [Deductive Logic](#deductive logic)  
 [Logical Consistency](#logical consistency and completeness)  
 [Interpretation and Proof Theoretic Strength](#interpretation and proof theoretic strength)  
