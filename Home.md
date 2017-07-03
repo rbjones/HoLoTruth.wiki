@@ -5,7 +5,7 @@ HoLoTruth is the centrepiece of the transition from computation to inference pro
 
 It is envisaged that the present paradigm for interactive theorem proving on locally complete logical structures be evolved into support for reasoning in and contributing to globally distributed contexts, and that proof itself becomes a distributed collaboration between intelligent meat and machine in a marketplace which provides an incubator for deductive intelligence.
 
-**[Language Truth and Logic](language and logic)**
+**[Language Truth and Logic](Language and Logic)**
 
 [toc](_toc)
 
