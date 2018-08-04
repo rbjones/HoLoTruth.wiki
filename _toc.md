@@ -1,7 +1,7 @@
 
 [The DA-Hol Manifesto](The DA‑Hol Manifesto)  
 * [The Ambition](The Ambition)  
-    - [Formal  Mathematics](Formal Mathematics)
+    - [Formal  Mathematics](Formal-Mathematics)
     - [Deductive Cloud](Deductive Cloud)
     - [General Deductive Intelligence](General Deductive Intelligence)
     - [Deductive Smart Contracts](Deductive Smart Contracts)
